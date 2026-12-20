@@ -1,0 +1,48 @@
+{
+  "name": "chase-mem",
+  "version": "0.1.0",
+  "description": "chase \u2014 persistent memory for coding agents. Captures what your agent does, indexes it locally, and feeds the relevant parts back next session.",
+  "type": "module",
+  "bin": {
+    "chase": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node dist/selftest.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "author": "Pothuganti Jeshwanth",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeshwanth555/chase.git"
+  },
+  "homepage": "https://github.com/jeshwanth555/chase#readme",
+  "bugs": {
+    "url": "https://github.com/jeshwanth555/chase/issues"
+  },
+  "keywords": [
+    "mcp",
+    "claude-code",
+    "agent-memory",
+    "sqlite",
+    "ai-agents",
+    "cli"
+  ]
+}
