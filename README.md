@@ -50,3 +50,4 @@ npm i && npm test
 ## License
 
 MIT. Inspired by the idea behind [claude-mem](https://github.com/thedotmack/claude-mem); this is an independent implementation.
+"# chase-v0.1.0" 
